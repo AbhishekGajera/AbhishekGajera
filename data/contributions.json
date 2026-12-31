@@ -2,11 +2,11 @@
  "username": "AbhishekGajera",
  "range": {
   "from": "2025-12-28",
-  "to": "2026-12-30"
+  "to": "2026-12-31"
  },
- "total": 5285,
- "active_days": 347,
- "current_streak": 55,
+ "total": 5296,
+ "active_days": 348,
+ "current_streak": 56,
  "longest_streak": 69,
  "best_day": {
   "date": "2026-08-26",
@@ -25,7 +25,7 @@
   "2026-09": 647,
   "2026-10": 471,
   "2026-11": 34,
-  "2026-12": 437
+  "2026-12": 448
  },
  "days": [
   {
@@ -1866,7 +1866,12 @@
   {
    "date": "2026-12-30",
    "level": 1,
-   "count": 11
+   "count": 12
+  },
+  {
+   "date": "2026-12-31",
+   "level": 1,
+   "count": 10
   }
  ]
 }
